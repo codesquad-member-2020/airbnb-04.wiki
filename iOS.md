@@ -37,6 +37,19 @@ public protocol Publisher {
 - 1: subscriber는 publisher의  subcribe(_:) 을 호출할 수 있다. 
 - 2: subscibe(_: ) 구현체는 receive(subscriber: )호출하여 subscriber를 publisher에 연결한다. (subscription을 만든다.)
 
+### Convenience Publishers
+* Future
+  * 단일값을 출력, 성공과 실패를 구분함(Result type)
+* Just
+  * 값을 한번만 출력, 실패가 없음
+* Deferred
+* Empty
+* Fail
+  * 항상 실패함
+* Record
+
+### ConnectablePublisher
+
 
 
 ## Operators 
