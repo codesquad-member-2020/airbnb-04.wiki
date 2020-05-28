@@ -1,5 +1,7 @@
 ### AIRBNB 4조 API 문서
 
+https://hackmd.io/yVvCcxdxTC-MAft6x9ViwA?both
+
 - 첫 화면은 로그인으로, 로그인한 사용자
 - authorization header에 토큰 담아서 로그인 정보 받음
 
