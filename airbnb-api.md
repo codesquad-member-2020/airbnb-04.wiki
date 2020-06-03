@@ -3,7 +3,19 @@
 
 ### 1. 사용자가 조건을 입력했을 때 조건에 해당하는 집들을 리턴하는 API 
  - GET) http://192.168.1.5:8080/api/airbnb/houses   
-    
+#### 쿼리 파라미터 예시
+```
+  checkin : 2020-10-01
+  checkout : 2020-10-03
+  adults : 1
+  children : 1
+  infants : 0
+  min_price : 0
+  max_price : 100000
+  search : new
+``` 
+
+   
  ```
  [
    {
