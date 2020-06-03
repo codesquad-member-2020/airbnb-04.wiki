@@ -137,6 +137,15 @@
 ### 4. 집을 예약하는 API
  - POST) http://192.168.1.5:8080/api/airbnb/houses/{houseId}/reserve
 
+#### 쿼리 파라미터 예시
+```
+  checkin : 2020-10-01
+  checkout : 2020-10-03
+  adults : 1
+  children : 1
+  infants : 0
+``` 
+
 ### 5. 집을 즐겨찾기하는 API
  - POST) http://192.168.1.5:8080/api/airbnb/houses/{houseId}/bookmark
 
@@ -208,3 +217,26 @@
 ### 7. 예약을 취소하는 API
  - DELETE) http://192.168.1.5:8080/api/airbnb/reservations/{bookingId}/cancel
 
+### 8. 예약한 집 목록을 리턴하는 APi
+- GET) http://192.168.1.5:8080/api/airbnb/users/{userId}/reservations
+
+```
+{
+   "bookingId":6,
+   "roomType":"Entire home/apt",
+   "url":"https://a0.muscache.com/im/pictures/47793675/5065e764_original.jpg?aki_policy=large\r",
+   "checkInDate":"2020-05-02",
+   "checkOutDate":"2020-05-04",
+   "guestCount":10,
+   "originalPrice":9750,
+   "salePrice":9750,
+   "reviewCount":20,
+   "rate":97,
+   "nightCount":10,
+   "roomCharge":97500,
+   "cleaningFee":3000,
+   "serviceFee":7800,
+   "taxes":9750,
+   "total":118050
+}
+```
